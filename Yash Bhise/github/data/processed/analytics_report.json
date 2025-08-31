@@ -1,0 +1,406 @@
+{
+  "timestamp": "2025-08-31T17:11:01.538035",
+  "summary": {
+    "total_appointments": 50,
+    "confirmed_appointments": 48,
+    "pending_appointments": 2,
+    "total_doctors": 10,
+    "total_departments": 10,
+    "avg_wait_time": 16.36,
+    "avg_satisfaction": 2.86,
+    "total_revenue": "10750",
+    "appointment_confirmation_rate": 96.0
+  },
+  "trends": {
+    "daily_trends": [
+      {
+        "date": "2025-01-15 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 18.5,
+        "avg_satisfaction": 3.3333333333333335
+      },
+      {
+        "date": "2025-01-16 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 13.666666666666666,
+        "avg_satisfaction": 3.1666666666666665
+      },
+      {
+        "date": "2025-01-17 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 24.5,
+        "avg_satisfaction": 2.6666666666666665
+      },
+      {
+        "date": "2025-01-18 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 18.666666666666668,
+        "avg_satisfaction": 3.3333333333333335
+      },
+      {
+        "date": "2025-01-19 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 8.833333333333334,
+        "avg_satisfaction": 2.0
+      },
+      {
+        "date": "2025-01-20 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 15.666666666666666,
+        "avg_satisfaction": 2.6666666666666665
+      },
+      {
+        "date": "2025-01-21 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 21.166666666666668,
+        "avg_satisfaction": 2.8333333333333335
+      },
+      {
+        "date": "2025-01-22 00:00:00",
+        "appointment_count": 6,
+        "daily_revenue": 1300,
+        "avg_wait_time": 10.0,
+        "avg_satisfaction": 2.6666666666666665
+      },
+      {
+        "date": "2025-01-23 00:00:00",
+        "appointment_count": 2,
+        "daily_revenue": 350,
+        "avg_wait_time": 16.0,
+        "avg_satisfaction": 3.5
+      }
+    ],
+    "weekly_trends": [
+      {
+        "week": 3,
+        "appointment_id": 30,
+        "cost": 6500,
+        "wait_time_minutes": 16.833333333333332
+      },
+      {
+        "week": 4,
+        "appointment_id": 20,
+        "cost": 4250,
+        "wait_time_minutes": 15.65
+      }
+    ],
+    "monthly_trends": [
+      {
+        "month": 1,
+        "appointment_id": 50,
+        "cost": 10750,
+        "satisfaction_score": 2.86
+      }
+    ],
+    "department_trends": [
+      {
+        "department": "Cardiology",
+        "appointment_id": 5,
+        "cost": 550,
+        "wait_time_minutes": 9.8,
+        "satisfaction_score": 2.8
+      },
+      {
+        "department": "Dermatology",
+        "appointment_id": 5,
+        "cost": 1600,
+        "wait_time_minutes": 16.2,
+        "satisfaction_score": 3.0
+      },
+      {
+        "department": "Endocrinology",
+        "appointment_id": 4,
+        "cost": 600,
+        "wait_time_minutes": 11.25,
+        "satisfaction_score": 2.25
+      },
+      {
+        "department": "Mental Health",
+        "appointment_id": 4,
+        "cost": 800,
+        "wait_time_minutes": 14.25,
+        "satisfaction_score": 2.75
+      },
+      {
+        "department": "Neurology",
+        "appointment_id": 4,
+        "cost": 800,
+        "wait_time_minutes": 20.25,
+        "satisfaction_score": 3.5
+      },
+      {
+        "department": "Oncology",
+        "appointment_id": 4,
+        "cost": 400,
+        "wait_time_minutes": 17.5,
+        "satisfaction_score": 2.25
+      },
+      {
+        "department": "Orthopedics",
+        "appointment_id": 5,
+        "cost": 850,
+        "wait_time_minutes": 16.2,
+        "satisfaction_score": 2.8
+      },
+      {
+        "department": "Pediatrics",
+        "appointment_id": 4,
+        "cost": 800,
+        "wait_time_minutes": 19.0,
+        "satisfaction_score": 2.25
+      },
+      {
+        "department": "Primary Care",
+        "appointment_id": 5,
+        "cost": 750,
+        "wait_time_minutes": 18.4,
+        "satisfaction_score": 3.2
+      },
+      {
+        "department": "Surgery",
+        "appointment_id": 6,
+        "cost": 3000,
+        "wait_time_minutes": 16.0,
+        "satisfaction_score": 3.3333333333333335
+      },
+      {
+        "department": "Women's Health",
+        "appointment_id": 4,
+        "cost": 600,
+        "wait_time_minutes": 22.5,
+        "satisfaction_score": 3.0
+      }
+    ],
+    "doctor_trends": [
+      {
+        "doctor_name": "Dr. Amanda Kim",
+        "appointment_id": 1,
+        "cost": 150,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Amanda Lee",
+        "appointment_id": 1,
+        "cost": 200,
+        "satisfaction_score": 5.0
+      },
+      {
+        "doctor_name": "Dr. Andrew Thompson",
+        "appointment_id": 2,
+        "cost": 200,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Christopher Martinez",
+        "appointment_id": 2,
+        "cost": 300,
+        "satisfaction_score": 2.5
+      },
+      {
+        "doctor_name": "Dr. Danielle Lee",
+        "appointment_id": 1,
+        "cost": 150,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. David Rodriguez",
+        "appointment_id": 2,
+        "cost": 400,
+        "satisfaction_score": 2.5
+      },
+      {
+        "doctor_name": "Dr. David Thompson",
+        "appointment_id": 1,
+        "cost": 150,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Elizabeth Wang",
+        "appointment_id": 2,
+        "cost": 1000,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. James Lee",
+        "appointment_id": 1,
+        "cost": 150,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. James Wilson",
+        "appointment_id": 1,
+        "cost": 100,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Jennifer Adams",
+        "appointment_id": 2,
+        "cost": 400,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Jessica Adams",
+        "appointment_id": 1,
+        "cost": 200,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Jessica Kim",
+        "appointment_id": 1,
+        "cost": 200,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Kevin Park",
+        "appointment_id": 1,
+        "cost": 200,
+        "satisfaction_score": 1.0
+      },
+      {
+        "doctor_name": "Dr. Kevin Wilson",
+        "appointment_id": 1,
+        "cost": 200,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Laura Gonzalez",
+        "appointment_id": 2,
+        "cost": 1000,
+        "satisfaction_score": 3.5
+      },
+      {
+        "doctor_name": "Dr. Lisa Rodriguez",
+        "appointment_id": 2,
+        "cost": 650,
+        "satisfaction_score": 2.5
+      },
+      {
+        "doctor_name": "Dr. Lisa Wang",
+        "appointment_id": 1,
+        "cost": 500,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Maria Gonzalez",
+        "appointment_id": 2,
+        "cost": 1000,
+        "satisfaction_score": 4.5
+      },
+      {
+        "doctor_name": "Dr. Mark Johnson",
+        "appointment_id": 2,
+        "cost": 300,
+        "satisfaction_score": 3.5
+      },
+      {
+        "doctor_name": "Dr. Michael Chen",
+        "appointment_id": 3,
+        "cost": 400,
+        "satisfaction_score": 3.3333333333333335
+      },
+      {
+        "doctor_name": "Dr. Nicole Adams",
+        "appointment_id": 2,
+        "cost": 300,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Rachel Green",
+        "appointment_id": 2,
+        "cost": 350,
+        "satisfaction_score": 2.5
+      },
+      {
+        "doctor_name": "Dr. Robert Davis",
+        "appointment_id": 2,
+        "cost": 200,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Ryan Wilson",
+        "appointment_id": 2,
+        "cost": 400,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Sarah Johnson",
+        "appointment_id": 2,
+        "cost": 300,
+        "satisfaction_score": 3.5
+      },
+      {
+        "doctor_name": "Dr. Sarah Kim",
+        "appointment_id": 2,
+        "cost": 300,
+        "satisfaction_score": 2.0
+      },
+      {
+        "doctor_name": "Dr. Stephanie Kim",
+        "appointment_id": 2,
+        "cost": 400,
+        "satisfaction_score": 3.0
+      },
+      {
+        "doctor_name": "Dr. Thomas Brown",
+        "appointment_id": 2,
+        "cost": 250,
+        "satisfaction_score": 4.0
+      },
+      {
+        "doctor_name": "Dr. William Chen",
+        "appointment_id": 2,
+        "cost": 400,
+        "satisfaction_score": 2.5
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "Appointment Types",
+      "insight": "Most popular appointment type is 'Check-up' with 17 appointments",
+      "recommendation": "Consider increasing capacity for this appointment type"
+    },
+    {
+      "category": "Department Utilization",
+      "insight": "'Endocrinology' has highest utilization at 93.33%",
+      "recommendation": "Consider expanding capacity or redistributing workload"
+    },
+    {
+      "category": "Department Utilization",
+      "insight": "'Primary Care' has lowest utilization at 38.0%",
+      "recommendation": "Consider marketing initiatives or cross-training staff"
+    },
+    {
+      "category": "Patient Experience",
+      "insight": "Average wait time is 16.4 minutes, which is above target",
+      "recommendation": "Implement appointment scheduling optimization and staff training"
+    },
+    {
+      "category": "Patient Experience",
+      "insight": "Average satisfaction score is 2.9/5.0, below target",
+      "recommendation": "Conduct patient feedback surveys and implement improvement initiatives"
+    },
+    {
+      "category": "Financial Performance",
+      "insight": "Total revenue: $10,750.00, Average per appointment: $215.00",
+      "recommendation": "Focus on high-value appointment types and optimize scheduling"
+    },
+    {
+      "category": "Staff Performance",
+      "insight": "'Dr. Amanda Lee' has highest patient satisfaction at 5.0/5.0",
+      "recommendation": "Use as benchmark for best practices training"
+    }
+  ],
+  "metadata": {
+    "total_records_analyzed": 50,
+    "analysis_date": "2025-08-31",
+    "version": "1.0.0"
+  }
+}

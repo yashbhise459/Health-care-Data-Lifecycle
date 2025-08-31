@@ -1,0 +1,14 @@
+# Simplified requirements for better Windows compatibility
+pandas
+numpy
+streamlit
+plotly
+matplotlib
+seaborn
+scikit-learn
+jupyter
+ipykernel
+openpyxl
+xlrd
+python-dateutil
+pytz
